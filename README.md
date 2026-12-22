@@ -36,3 +36,16 @@ Uber-Analysis-Project/
 ├── Uber.pbix
 └── README.md
 ```
+
+## How to Use
+
+1. Download the `.pbix` file and the `Datasets/` folder from this repository.
+2. Open **Power BI Desktop** and load `Uber.pbix`.
+3. Update the data source path in **Transform data > Data source settings** to point to your local `Datasets/` folder.
+4. Click **Refresh** to interact with the report.
+
+## Author
+
+**Manikanta Bandi**
+* GitHub: [@manikantabandi2003](https://github.com/manikantabandi2003)
+* Email: manikantabandi2003@gmail.com
